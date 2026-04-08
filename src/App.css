@@ -1,0 +1,211 @@
+
+
+.app_container{
+  width: 800px;
+  height: 480px;
+  transform: scale(.75);
+  transform-origin: top left;
+}
+
+.outer_wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+}
+/*Hourly Dashboard*/
+
+.hourly_dashboard_h1{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 900;
+  background: #ff9a1e64;
+  height: 1.8rem;
+  width: 135%;
+}
+
+.hourly_dashboard{
+  background-image: url('../public/hollowed_boxes.svg');
+  background-size:cover;       /* stretch to cover whole area */
+  background-repeat: no-repeat; /* no repeating */
+  background-position: center;  /* center the image */
+  display: flex;
+  width: 135%;
+  height: 135%;
+}
+.graph_container_hourly{
+  background: #ffc57e;
+  border-radius: 12px;
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  margin-top: 3%;
+  margin-bottom: 3%;
+  margin-left: 3%;
+  margin-right: 3%;
+}
+
+
+/*Home Dashboard Components*/
+.home_dashboard{
+  background-image: url('../public/rainbow-vortex_background.svg');
+  background-size:cover;       /* stretch to cover whole area */
+  background-repeat: no-repeat; /* no repeating */
+  background-position: center;  /* center the image */
+  display: flex;
+  grid-template-columns: .2fr 1fr;
+  grid-auto-rows: auto;
+  grid-gap: 1rem;
+  width: 135%;
+  height: 135%;
+}
+
+.time_currentday_card{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  color: rgb(255, 255, 255);
+  padding: 1rem;
+  
+}
+
+.graph_container{
+  background: #ffb254;
+  border-radius: 12px;
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  margin-top: 3%;
+  margin-right: 5%;
+  margin-bottom: 3%;
+}
+
+.graph_image{
+  width: 95%;
+  height: 95%;
+  max-width: 1000px;
+
+}
+.card_time{
+  background: #8f6635;
+  color: white;
+  border-radius: 12px;
+  padding: 16px;
+  width: 6.5rem;
+  height: 1.5rem;
+  font-weight: 700;
+  font-size: 1.05rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  align-items: center;
+}
+
+/*Transition dashboards*/
+.fade {
+  transition: opacity 1s ease-in-out;
+}
+
+.show {
+  opacity: 1;
+}
+
+.hide {
+  opacity: 0;
+}
+
+/*
+Daily Dashboard components
+*/
+.daily_dashboard_h1{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 900;
+  background: #4b2401;
+  height: 1.8rem;
+  width: 135%;
+}
+
+.daily_dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 8px;
+  padding: 20px;
+  background-image: url('../public/Flat_mountain_background.svg'); /* path to your SVG */
+  background-size: cover;       /* stretch to cover whole area */
+  background-repeat: no-repeat; /* no repeating */
+  background-position: center;  /* center the image */
+  width: 135%;
+  height: 135;
+}
+
+.rain_drop_icon{
+  width: 30px;
+  height: 30px;
+  vertical-align: middle;
+  align-items: center;
+}
+
+.thermometer_icon{
+  width: 32px;
+  height: 32px;
+  vertical-align: middle;
+  align-items: center;
+}
+
+.weather_icon {
+  width: 100px;
+  height: 87px;
+  align-items: center;
+}
+
+
+
+.card_component_wind_precp {
+  background: #713501;
+  font-size: .9rem;
+  padding: 2px 2px;
+  border-radius: 5px;
+  display: inline-block;
+}
+
+.card_component_handl {
+  background: #f8b072;
+  align-items: center;
+  display: flex;
+  gap: 4px;
+  font-size: 1.3rem;
+  padding: 1px 3.2px;
+  border-radius: 5px;
+  justify-content: flex-start;
+}
+
+.card_component_day {
+  background: #d56402;
+  padding: 6px 10px;
+  border-radius: 8px;
+  display: inline-block;
+  font-size: 1.3rem;
+  margin-top: -22px;
+  font-weight: 700;
+}
+
+.card {
+  background: #ff973d;
+  color: white;
+  border-radius: 12px;
+  padding: 16px;
+  width: 10rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  align-items: center;
+}

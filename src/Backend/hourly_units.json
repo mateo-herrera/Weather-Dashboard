@@ -1,0 +1,1 @@
+{"time": "iso8601", "temperature_2m": "\u00b0F", "relative_humidity_2m": "%", "snowfall": "inch", "showers": "inch", "snow_depth": "ft", "rain": "inch", "precipitation": "inch", "precipitation_probability": "%", "apparent_temperature": "\u00b0F", "visibility": "ft", "wind_speed_10m": "mp/h", "cloud_cover": "%", "weather_code": "wmo code", "wind_gusts_10m": "mp/h"}

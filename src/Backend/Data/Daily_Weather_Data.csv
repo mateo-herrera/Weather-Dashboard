@@ -1,0 +1,8 @@
+time,weather_code,temperature_2m_max,temperature_2m_min,precipitation_hours,wind_speed_10m_max,day
+2026-04-08,3,57.9,35.4,0.0,8.7,Wednesday
+2026-04-09,3,52.2,34.7,0.0,6.8,Thursday
+2026-04-10,3,48.5,33.7,0.0,7.8,Friday
+2026-04-11,2,56.0,35.9,0.0,7.0,Saturday
+2026-04-12,61,57.2,37.3,5.0,8.6,Sunday
+2026-04-13,61,57.1,43.9,4.0,7.9,Monday
+2026-04-14,3,60.6,46.4,0.0,7.7,Tuesday
