@@ -6,8 +6,8 @@ import time
 from Visualizations import main_weekly_plot
 from Hourly_visualizatons import main_hourly_lineplot
 
-
-api_url= "https://api.open-meteo.com/v1/forecast?latitude=52.52&longitude=13.41&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_hours,wind_speed_10m_max&hourly=temperature_2m,relative_humidity_2m,snowfall,showers,snow_depth,rain,precipitation,precipitation_probability,apparent_temperature,visibility,wind_speed_10m,cloud_cover,weather_code,wind_gusts_10m&wind_speed_unit=mph&temperature_unit=fahrenheit&precipitation_unit=inch"
+#Insert API URL from https://api.open-meteo.com
+api_url= 
 
 
 
